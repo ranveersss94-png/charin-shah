@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Marketing Roadmap - Add 10K+ Followers</title>
+    <meta name="description" content="The only roadmap you'll ever need to grow your Instagram from scratch without spending hours creating content. Get 10K+ followers and position yourself as THE industry expert.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        /* Exit Intent Popup */
+        .exit-popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(5px);
+            z-index: 10000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .exit-popup-overlay.show {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .exit-popup {
+            background: white;
+            border-radius: 25px;
+            padding: 50px;
+            max-width: 600px;
+            width: 90%;
+            position: relative;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(243, 94, 167, 0.3);
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .exit-popup-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: #999;
+            cursor: pointer;
+            background: none;
+            border: none;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .exit-popup-close:hover {
+            color: #f35ea7;
+            transform: rotate(90deg);
+        }
+
+        .exit-popup h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #f35ea7;
+            margin-bottom: 20px;
+        }
+
+        .exit-popup p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .exit-popup .price-highlight {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #f35ea7;
+            margin: 20px 0;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        header.scrolled {
+            padding: 5px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #f35ea7 0%, #ff8cc6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #f35ea7;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: #f35ea7;
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, #f35ea7 0%, #ff8cc6 100%);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(243, 94, 167, 0.3);
+            white-space: nowrap;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(243, 94, 167, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 140px 20px 80px;
+            text-align: center;
+            background: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: linear-gradient(135deg, rgba(243, 94, 167, 0.1) 0%, rgba(255, 140, 198, 0.1) 100%);
+            border-radius: 50%;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, rgba(255, 140, 198, 0.08) 0%, rgba(243, 94, 167, 0.08) 100%);
+            border-radius: 50%;
+            animation: float 25s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(30px, 30px) rotate(180deg); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content.fade-in {
+            animation: fadeInUp 0.8s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .eyebrow {
+            color: #f35ea7;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .headline-punch {
+            font-size: 3.2rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, #f35ea7 0%, #ff8cc6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subheadline {
+            font-size: 1.15rem;
+            font-weight: 300;
+            color: #555;
+            margin-bottom: 35px;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .price-box {
+            background: linear-gradient(135deg, #fff5fa 0%, #ffe6f2 100%);
+            border: 2px solid #f35ea7;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            margin: 0 auto 35px;
+            box-shadow: 0 10px 40px rgba(243, 94, 167, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .price-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(243, 94, 167, 0.15);
+        }
+
+        .price {
+            font-size: 4rem;
+            font-weight: 900;
+            color: #f35ea7;
+            line-height: 1;
+        }
+
+        .price-explain {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 12px;
+            font-style: italic;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #f35ea7 0%, #ff8cc6 100%);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(243, 94, 167, 0.3);
+            border: none;
+            cursor: pointer;
+            margin: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(243, 94, 167, 0.4);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+            line-height: 1.3;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #fff5fa 0%, #ffe6f2 100%);
+        }
+
+        /* Founder Image Placeholder */
+        .founder-section {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 1000px;
+            margin: 0 auto 60px;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(243, 94, 167, 0.1);
+        }
+
+        .founder-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f35ea7 0%, #ff8cc6 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            flex-shrink: 0;
+            box-shadow: 0 10px 30px rgba(243, 94, 167, 0.3);
+        }
+
+        .founder-content h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+
+        .founder-content p {
+            color: #555;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        /* Graph Section */
+        .graph-section {
+            text-align: center;
+        }
+
+        .graphs-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto 40px;
+        }
+
+        .graph-container {
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(243, 94, 167, 0.1);
+            transition: all 0.4s ease;
+        }
+
+        .graph-container:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 50px rgba(243, 94, 167, 0.15);
+        }
+
+        .graph-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .graph-subtitle {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .before-title {
+            color: #999;
+        }
+
+        .after-title {
+            color: #f35ea7;
+        }
+
+        .graph {
+            position: relative;
+            height: 300px;
+            margin: 20px 0;
+        }
+
+        .graph svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Card Grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border: 2px solid rgba(243, 94, 167, 0.15);
+            border-radius: 20px;
+            padding: 35px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 5px 20px rgba(243, 94, 167, 0.08);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #f35ea7;
+            box-shadow: 0 20px 50px rgba(243, 94, 167, 0.2);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 18px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover .card-icon {
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #1a1a1a;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.7;
+            font-size: 0.98rem;
+        }
+
+        /* Transition Box */
+        .transition-box {
+            background: linear-gradient(135deg, #fff5fa 0%, #ffe6f2 100%);
+            border: 2px solid #f35ea7;
+            border-radius: 20px;
+            padding: 35px;
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(243, 94, 167, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .transition-box:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 50px rgba(243, 94, 167, 0.15);
+        }
+
+        .transition-box h3 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #f35ea7;
+            margin-bottom: 12px;
+        }
+
+        .transition-box p {
+            font-size: 1.05rem;
+            color: #333;
+        }
+
+        /* Bonus Cards - Special styling */
+        .bonus-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            font-size: 1.05rem;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .agent-details {
+            background: linear-gradient(135deg, #fff5fa 0%, #ffe6f2 100%);
+            border: 2px solid rgba(243, 94, 167, 0.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .agent-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(243, 94, 167, 0.2);
+        }
+
+        .agent-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .agent-number {
+            background: #f35ea7;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .agent-info {
+            flex: 1;
+        }
+
+        .agent-info h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #f35ea7;
+            margin-bottom: 5px;
+        }
+
+        .agent-info p {
+            font-size: 0.92rem;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .lifetime-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #f35ea7 0%, #ff8cc6 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-top: 15px;
+            box-shadow: 0 5px 15px rgba(243, 94, 167, 0.3);
+        }
+
+        /* Final CTA */
+        .final-cta {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .final-cta h2 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 25px;
+        }
+
+        .final-cta p {
+            font-size: 1.15rem;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        /* Scroll animations */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            .nav-cta {
+                padding: 8px 20px;
+                font-size: 0.85rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+                margin-bottom: 12px;
+                line-height: 1.3;
+            }
+
+            .headline-punch {
+                font-size: 1.4rem;
+                line-height: 1.4;
+                margin-bottom: 20px;
+            }
+
+            .eyebrow {
+                font-size: 0.85rem;
+                margin-bottom: 12px;
+            }
+
+            .subheadline {
+                font-size: 1rem;
+                margin-bottom: 25px;
+                padding: 0 10px;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+                margin-bottom: 35px;
+                padding: 0 10px;
+                line-height: 1.3;
+            }
+
+            .eyebrow {
+                font-size: 0.9rem;
+            }
+
+            .subheadline {
+                font-size: 1rem;
+            }
+
+            .price {
+                font-size: 3rem;
+            }
+
+            .price-box {
+                padding: 25px;
+            }
+
+            .price-explain {
+                font-size: 0.85rem;
+            }
+
+            .cta-button {
+                font-size: 1rem;
+                padding: 16px 35px;
+                margin: 8px;
+            }
+
+            .hero {
+                padding: 110px 15px 50px;
+            }
+
+            section {
+                padding: 50px 15px;
+            }
+
+            .card-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .card {
+                padding: 28px;
+            }
+
+            .card h3 {
+                font-size: 1.25rem;
+            }
+
+            .card p {
+                font-size: 0.95rem;
+            }
+
+            .graphs-wrapper {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .graph-container {
+                padding: 25px 20px;
+            }
+
+            .graph-title {
+                font-size: 1.3rem;
+            }
+
+            .graph-subtitle {
+                font-size: 0.88rem;
+            }
+
+            .graph {
+                height: 250px;
+            }
+
+            .final-cta h2 {
+                font-size: 1.8rem;
+            }
+
+            .final-cta p {
+                font-size: 1rem;
+            }
+
+            .transition-box {
+                padding: 28px;
+            }
+
+            .transition-box h3 {
+                font-size: 1.4rem;
+            }
+
+            .transition-box p {
+                font-size: 0.95rem;
+            }
+
+            .bonus-intro {
+                font-size: 0.95rem;
+            }
+
+            .exit-popup {
+                padding: 35px 25px;
+            }
+
+            .exit-popup h2 {
+                font-size: 1.8rem;
+            }
+
+            .exit-popup p {
+                font-size: 1rem;
+            }
+
+            .exit-popup .price-highlight {
+                font-size: 2.2rem;
+            }
+
+            .founder-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 20px;
+            }
+
+            .founder-image {
+                width: 150px;
+                height: 150px;
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5rem;
+                margin-bottom: 10px;
+                line-height: 1.3;
+            }
+
+            .headline-punch {
+                font-size: 1.2rem;
+                line-height: 1.4;
+                margin-bottom: 18px;
+            }
+
+            .eyebrow {
+                font-size: 0.8rem;
+            }
+
+            .subheadline {
+                font-size: 0.95rem;
+                padding: 0 5px;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+                padding: 0 5px;
+            }
+
+            .price {
+                font-size: 2.5rem;
+            }
+
+            .cta-button {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .nav-cta {
+                padding: 7px 15px;
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Exit Intent Popup -->
+    <div class="exit-popup-overlay" id="exitPopup">
+        <div class="exit-popup">
+            <button class="exit-popup-close" onclick="closeExitPopup()">&times;</button>
+            <h2>Wait! Don't Miss Out! 😱</h2>
+            <p>You're about to leave without the ONE thing that could transform your Instagram forever...</p>
+            <div class="price-highlight">₹38</div>
+            <p><strong>That's less than a coffee!</strong> Get the complete Instagram Growth Roadmap + ₹35,000 worth of bonuses right now.</p>
+            <a href="#order" class="cta-button" onclick="closeExitPopup()">YES! I WANT THIS NOW</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">✨</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#bonuses">Bonuses</a></li>
+                <li><a href="#modules">Modules</a></li>
+            </ul>
+            <a href="#order" class="nav-cta">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <div class="eyebrow">✨ 60 Minutes That Could Change Your Instagram Game Forever</div>
+            <h1>Master Instagram. Build your audience. Dominate your niche.</h1>
+            <p class="subheadline">The only roadmap you'll ever need to grow your Instagram from scratch... without spending hours creating content</p>
+            
+            <div class="price-box">
+                <div class="price">₹38</div>
+                <p class="price-explain">Why ₹38 and not free? I wanted this to be free, but I only want serious people who'll actually implement this. The tiny investment filters out tire-kickers.</p>
+            </div>
+
+            <a href="#order" class="cta-button">GET INSTANT ACCESS NOW</a>
+        </div>
+    </section>
+
+    <!-- Graph Section -->
+    <section class="graph-section gradient-bg">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Here's What Happens When You Follow The Roadmap</h2>
+            
+            <!-- Founder Section with Photo Placeholder -->
+            <div class="founder-section scroll-reveal">
+                <div class="founder-image">
+                    👤
+                    <!-- Replace with: <img src="charin-shah-photo.jpg" alt="Charin Shah" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;"> -->
+                </div>
+                <div class="founder-content">
+                    <h3>Hi, I'm Charin Shah</h3>
+                    <p>I've helped hundreds of creators go from struggling at 500 followers to building audiences of 100K+ using this exact system. No fancy equipment. No expensive ads. Just a proven roadmap that consistently delivers results for my clients.</p>
+                </div>
+            </div>
+
+            <div class="graphs-wrapper">
+                <!-- BEFORE Graph -->
+                <div class="graph-container scroll-reveal">
+                    <div class="graph-title before-title">❌ BEFORE</div>
+                    <p class="graph-subtitle">Inconsistent growth, no clear system</p>
+                    <svg viewBox="0 0 400 300" class="graph">
+                        <line x1="40" y1="250" x2="360" y2="250" stroke="#e0e0e0" stroke-width="1"/>
+                        <line x1="40" y1="200" x2="360" y2="200" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        <line x1="40" y1="150" x2="360" y2="150" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        <line x1="40" y1="100" x2="360" y2="100" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        <line x1="40" y1="50" x2="360" y2="50" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        
+                        <text x="30" y="255" font-size="10" fill="#999" text-anchor="end">0</text>
+                        <text x="30" y="205" font-size="10" fill="#999" text-anchor="end">1K</text>
+                        <text x="30" y="155" font-size="10" fill="#999" text-anchor="end">2K</text>
+                        <text x="30" y="105" font-size="10" fill="#999" text-anchor="end">3K</text>
+                        <text x="30" y="55" font-size="10" fill="#999" text-anchor="end">4K</text>
+                        
+                        <defs>
+                            <linearGradient id="beforeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#999;stop-opacity:0.3" />
+                                <stop offset="100%" style="stop-color:#ccc;stop-opacity:0.1" />
+                            </linearGradient>
+                        </defs>
+                        
+                        <path d="M 40 240 L 100 235 L 160 230 L 220 225 L 280 222 L 340 220 L 360 220 L 360 250 L 40 250 Z" 
+                              fill="url(#beforeGradient)"/>
+                        
+                        <path d="M 40 240 L 100 235 L 160 230 L 220 225 L 280 222 L 340 220 L 360 220" 
+                              stroke="#999" 
+                              stroke-width="2.5" 
+                              fill="none"/>
+                        
+                        <circle cx="40" cy="240" r="4" fill="#999"/>
+                        <circle cx="360" cy="220" r="4" fill="#999"/>
+                        
+                        <rect x="120" y="180" width="160" height="22" fill="white" rx="4" stroke="#999" stroke-width="1.5"/>
+                        <text x="200" y="195" font-size="11" fill="#999" font-weight="700" text-anchor="middle">Inconsistent Growth</text>
+                    </svg>
+                </div>
+
+                <!-- AFTER Graph -->
+                <div class="graph-container scroll-reveal">
+                    <div class="graph-title after-title">✅ AFTER</div>
+                    <p class="graph-subtitle">Explosive growth to 350K+ with proven system</p>
+                    <svg viewBox="0 0 400 300" class="graph">
+                        <line x1="40" y1="250" x2="360" y2="250" stroke="#e0e0e0" stroke-width="1"/>
+                        <line x1="40" y1="200" x2="360" y2="200" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        <line x1="40" y1="150" x2="360" y2="150" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        <line x1="40" y1="100" x2="360" y2="100" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        <line x1="40" y1="50" x2="360" y2="50" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="3,3"/>
+                        
+                        <text x="30" y="255" font-size="10" fill="#999" text-anchor="end">3K</text>
+                        <text x="30" y="205" font-size="10" fill="#999" text-anchor="end">100K</text>
+                        <text x="30" y="155" font-size="10" fill="#999" text-anchor="end">200K</text>
+                        <text x="30" y="105" font-size="10" fill="#999" text-anchor="end">300K</text>
+                        <text x="30" y="55" font-size="10" fill="#999" text-anchor="end">350K</text>
+                        
+                        <defs>
+                            <linearGradient id="afterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#f35ea7;stop-opacity:0.7" />
+                                <stop offset="100%" style="stop-color:#ff8cc6;stop-opacity:0.3" />
+                            </linearGradient>
+                        </defs>
+                        
+                        <path d="M 40 240 Q 100 235, 180 180 T 280 80 T 360 45 L 360 250 L 40 250 Z" 
+                              fill="url(#afterGradient)"/>
+                        
+                        <path d="M 40 240 Q 100 235, 180 180 T 280 80 T 360 45" 
+                              stroke="#f35ea7" 
+                              stroke-width="2.5" 
+                              fill="none"/>
+                        
+                        <circle cx="40" cy="240" r="4" fill="#f35ea7"/>
+                        <circle cx="180" cy="180" r="4" fill="#f35ea7"/>
+                        <circle cx="360" cy="45" r="4" fill="#f35ea7"/>
+                        
+                        <rect x="30" y="215" width="50" height="20" fill="white" rx="4" stroke="#f35ea7" stroke-width="1.5"/>
+                        <text x="55" y="229" font-size="10" fill="#f35ea7" font-weight="700" text-anchor="middle">START</text>
+                        
+                        <rect x="120" y="155" width="120" height="20" fill="white" rx="4" stroke="#f35ea7" stroke-width="1.5"/>
+                        <text x="180" y="169" font-size="10" fill="#f35ea7" font-weight="700" text-anchor="middle">ROADMAP APPLIED</text>
+                        
+                        <rect x="300" y="20" width="55" height="20" fill="white" rx="4" stroke="#f35ea7" stroke-width="1.5"/>
+                        <text x="327" y="34" font-size="10" fill="#f35ea7" font-weight="700" text-anchor="middle">350K+</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="cta-section">
+                <a href="#order" class="cta-button">CLAIM YOUR ROADMAP NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonuses Section -->
+    <section id="bonuses">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">But Wait... There's More (I Know, I Know)</h2>
+            <div class="bonus-intro scroll-reveal">
+                <p>Look, I could charge ₹38 for the main roadmap alone and you'd get your money's worth 100 times over.</p>
+                <p>But I'm not going to do that.</p>
+                <p>Because I want you to have ZERO excuses. I want you to have everything you need to absolutely dominate Instagram.</p>
+                <p><strong>So here's what else you're getting when you grab this today:</strong></p>
+            </div>
+            <div class="card-grid">
+                <div class="card scroll-reveal">
+                    <div class="card-icon">📋</div>
+                    <h3>11,100+ Viral Hook Templates</h3>
+                    <p>Swipe-ready hooks that have generated millions of views. Just plug in your niche and watch the engagement roll in. Never struggle with the first line of your content again.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">👁️</div>
+                    <h3>2 Monthly Profile Review Sessions</h3>
+                    <p>I'll personally review your profile and tell you exactly what's holding you back. Get expert feedback on your content strategy, bio optimization, and engagement tactics. Worth its weight in gold.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🤖</div>
+                    <h3>3 Highly-Trained AI Agents</h3>
+                    <p>Get lifetime access to three specialized AI agents that work like having a full social media team in your pocket:</p>
+                    <div class="agent-details">
+                        <div class="agent-item">
+                            <div class="agent-number">1</div>
+                            <div class="agent-info">
+                                <h4>Content Ideation Agent</h4>
+                                <p>Generates unlimited viral content ideas tailored to your niche. Input your topic, get 30 days of content in 30 seconds.</p>
+                            </div>
+                        </div>
+                        <div class="agent-item">
+                            <div class="agent-number">2</div>
+                            <div class="agent-info">
+                                <h4>Script Writing Agent</h4>
+                                <p>Writes engaging hooks, captions, and full video scripts that stop the scroll. Trained on millions of high-performing posts.</p>
+                            </div>
+                        </div>
+                        <div class="agent-item">
+                            <div class="agent-number">3</div>
+                            <div class="agent-info">
+                                <h4>Analytics & Strategy Agent</h4>
+                                <p>Analyzes your performance data and tells you exactly what's working, what's not, and what to post next for maximum growth.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="lifetime-badge">🔥 LIFETIME ACCESS</span>
+                </div>
+            </div>
+            <div class="cta-section">
+                <a href="#order" class="cta-button">GET INSTANT ACCESS NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section id="features" class="gradient-bg">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Why Smart Business Owners Are Stuck At 500 Followers</h2>
+            <div class="card-grid">
+                <div class="card scroll-reveal">
+                    <div class="card-icon">❌</div>
+                    <h3>You Don't Know WHO You're Talking To</h3>
+                    <p>You're posting "business tips" to... everyone. The algorithm has no idea who to show it to. Result? Content dies at 50-200 views, no matter how good it is.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">❌</div>
+                    <h3>Inconsistency Kills Your Growth</h3>
+                    <p>You post for 2 weeks. Get 12 followers. Think "this isn't working" and quit. The reality: Instagram needs 30-90 days. Most people quit at day 23. Right before the breakthrough.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">❌</div>
+                    <h3>Your First 3 Seconds Are Boring</h3>
+                    <p>"Hey guys, today I want to talk about..." = SKIP. "I made ₹47K last month and here's the weird part..." = WATCH. If you don't stop the scroll in 1-2 seconds, your reel dies.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">❌</div>
+                    <h3>No Content Validation System</h3>
+                    <p>You GUESS what to post. You don't test. You don't analyze. You're not doubling down on what's working because you don't have a system.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">❌</div>
+                    <h3>You Treat Instagram Like A Portfolio</h3>
+                    <p>You post when you "feel inspired" or "have something to share." Instagram doesn't care about your feelings. The algorithm rewards accounts that act like MEDIA COMPANIES.</p>
+                </div>
+            </div>
+
+            <div class="transition-box scroll-reveal">
+                <h3>The REAL Underlying Issue?</h3>
+                <p>You're trying to reverse-engineer success by watching what others do... but you don't have a SYSTEM. That's exactly what this roadmap gives you.</p>
+            </div>
+            <div class="cta-section">
+                <a href="#order" class="cta-button">YES! I NEED THIS SYSTEM</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section id="modules">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Here's Everything Inside The Roadmap</h2>
+            <div class="card-grid">
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🎯</div>
+                    <h3>Find Your Niche (The Right Way)</h3>
+                    <p>Forget broad markets. I'll show you how to carve out a micro-niche so specific that your ideal followers can't help but hit that follow button. This alone is worth 10X what you're paying.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">👤</div>
+                    <h3>Who Is Your Target Audience?</h3>
+                    <p>Stop guessing. I'll walk you through the exact framework to identify who you're talking to, what keeps them up at night, and what makes them pull out their credit card.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">💡</div>
+                    <h3>Content Ideas That Actually Work</h3>
+                    <p>Never stare at a blank screen again. You'll get my proven content ideation system that generates months of high-performing post ideas in 30 minutes.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">📝</div>
+                    <h3>Scripting Reels That Go Viral</h3>
+                    <p>The difference between 200 views and 200,000 views? The script. I'm giving you my battle-tested scripting formula that's generated millions of views.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">✂️</div>
+                    <h3>Editing Like a Pro</h3>
+                    <p>Turn boring clips into scroll-stopping content. You'll learn the editing tricks that keep viewers watching until the very last second.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🔍</div>
+                    <h3>Instagram SEO Secrets</h3>
+                    <p>Yes, Instagram has SEO. And most people have no clue how to use it. You're about to become one of the few who do.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">📊</div>
+                    <h3>Insta Analysis Framework</h3>
+                    <p>Stop posting blindly. I'll teach you how to analyze what's working, what's not, and how to double down on winners.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">💭</div>
+                    <h3>Final Thoughts & Winning Mindset</h3>
+                    <p>The psychological game that separates those who quit after 30 days from those who build empires. This is the secret sauce nobody talks about.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🚀</div>
+                    <h3>The Upsell Strategy</h3>
+                    <p>Once you have attention, here's how to monetize it without feeling sleazy. Turn followers into customers ethically and profitably.</p>
+                </div>
+            </div>
+            <div class="cta-section">
+                <a href="#order" class="cta-button">CLAIM YOUR ROADMAP NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why This Works Section -->
+    <section class="gradient-bg">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Why This Works (When Everything Else Fails)</h2>
+            <div class="card-grid">
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🎭</div>
+                    <h3>Persona Development</h3>
+                    <p>You'll craft a magnetic personal brand that attracts your dream followers like moths to a flame.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">📸</div>
+                    <h3>Content Creation Mastery</h3>
+                    <p>Learn how to create stunning content anywhere, anytime. Your feed will look like a million bucks.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">💡</div>
+                    <h3>Ideation Mastery</h3>
+                    <p>Never run out of content ideas again. You'll have more ideas than you know what to do with.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">✅</div>
+                    <h3>Validation System</h3>
+                    <p>Test your ideas before you create. Stop wasting time on content nobody wants.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">💰</div>
+                    <h3>Monetization Blueprint</h3>
+                    <p>Turn attention into dollars. The ultimate goal of any social media presence.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🎯</div>
+                    <h3>Charin Framework</h3>
+                    <p>My proprietary system for consistent, profitable content that keeps followers coming back for more.</p>
+                </div>
+            </div>
+            <div class="cta-section">
+                <a href="#order" class="cta-button">GET INSTANT ACCESS FOR ₹38</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section>
+        <div class="container">
+            <div class="final-cta scroll-reveal">
+                <h2>This Is Your Moment</h2>
+                <p>You can keep struggling with Instagram, posting into the void, hoping something sticks...</p>
+                <p>Or you can follow the proven roadmap and start seeing real results in the next 60 days.</p>
+                <p><strong>The choice is yours. But choose fast - this offer won't last forever.</strong></p>
+                <a href="#order" class="cta-button">CLAIM YOUR ROADMAP FOR ₹38</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Spacing -->
+    <div style="height: 60px;"></div>
+
+    <script>
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('active');
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Hero fade in on load
+        window.addEventListener('load', () => {
+            document.querySelector('.hero-content').classList.add('fade-in');
+        });
+
+        // Exit Intent Detection
+        let exitPopupShown = false;
+        
+        document.addEventListener('mouseleave', function(e) {
+            if (e.clientY <= 0 && !exitPopupShown) {
+                showExitPopup();
+            }
+        });
+
+        // Mobile exit detection
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop < lastScrollTop && scrollTop < 100 && !exitPopupShown) {
+                if (Math.random() > 0.7) {
+                    showExitPopup();
+                }
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        function showExitPopup() {
+            if (!exitPopupShown) {
+                document.getElementById('exitPopup').classList.add('show');
+                exitPopupShown = true;
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeExitPopup() {
+            document.getElementById('exitPopup').classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close popup when clicking outside
+        document.getElementById('exitPopup').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeExitPopup();
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
